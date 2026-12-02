@@ -57,7 +57,7 @@ Features & Enhancements
 <img width="869" height="586" alt="2" src="https://github.com/user-attachments/assets/849b7b95-85be-494b-a890-6adf5306244b" />
 
 - Active effect display: shows how long a spell is still active on top of its cooldown bar
-  <img width="2560" height="1440" alt="WoWScrnShot_120226_030611" src="https://github.com/user-attachments/assets/31367e9a-8f34-4337-a4d1-20ddf7e644ca" />
+<img width="1479" height="857" alt="WoWScrnShot_120226_030547" src="https://github.com/user-attachments/assets/e61544bc-f30d-4936-85ad-ce118f136d14" />
 
 
 # 8. Commands
