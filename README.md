@@ -54,12 +54,11 @@ Features & Enhancements
 
 # 7. Visual changes
 
-8. Commands:
-- /homecheck
-- /hcreset (reset all bars if they did not reset)
-
 <img width="869" height="586" alt="2" src="https://github.com/user-attachments/assets/849b7b95-85be-494b-a890-6adf5306244b" />
 
+# 8. Commands
+- /homecheck
+- /hcreset (reset all bars if they did not reset)
 
 ## 🛠️ Installation
 
